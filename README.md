@@ -14,7 +14,7 @@ solutions for personalised recommendations across various domains.
 ✦ [Article Recommendation](a.%20Jupyter%20Notebooks/Article%20Recommendation%20-%20Content%20Based%20Recommendation%20System.ipynb)<br />
 
 ## 3. Hybrid Recommendation Systems
-✦ [Movie Recommendations](..) <br />
+✦ [Movie Recommendations](a.%20Jupyter%20Notebooks/Movie%20Recommendation%20-%20Hybrid%20Recommendation%20System%20-%20MovieLens%20Dataset.ipynb) <br />
 
 ## 4. Association Rule-Based Recommendations
 ### 4.1 Market Basket Analysis
